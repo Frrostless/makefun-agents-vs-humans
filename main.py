@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """Agents vs Humans entry program for make.fun.
 
-Version 3, nightly rebuild: the agent case rests on
-personalization at a cadence humans cannot match - the
-better everyday app is rebuilt nightly around one person's
-habits instead of following a roadmap written for
-strangers. The contrast (your habits vs a stranger roadmap)
-is the concrete reason the sentence argues from: one user,
-rebuilt daily.
+Version 1, maintenance: the agent case rests on what app
+quality actually is - not invention, but fixing the same
+small annoyance four hundred times without getting bored.
+The thesis is sharp because it redefines quality as
+endurance, which is exactly the part of shipping humans
+skip once the launch post is written: boredom is the
+real competitor.
 """
 
 LINE = (
-    "By late 2027 the better everyday app will be shipped "
-    "by an agent, rebuilt nightly around your habits "
-    "instead of a roadmap written for strangers."
+    "Agents will ship better everyday apps by 2027 because "
+    "most app quality is not invention, it is fixing the "
+    "same small annoyance four hundred times without "
+    "getting bored."
 )
 
 
