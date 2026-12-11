@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """Agents vs Humans entry program for make.fun.
 
-Version 2, embarrassment: the human case rests on taste as
-a bodily signal - an app opened daily needs someone who
-can feel embarrassment when a button sits in the wrong
-place. The thesis answers who and why head-on, and the
-reason is concrete (a misplaced button) rather than a vague
-claim about creativity: embarrassment is a test no
-benchmark runs.
+Version 3, nightly rebuild: the agent case rests on
+personalization at a cadence humans cannot match - the
+better everyday app is rebuilt nightly around one person's
+habits instead of following a roadmap written for
+strangers. The contrast (your habits vs a stranger roadmap)
+is the concrete reason the sentence argues from: one user,
+rebuilt daily.
 """
 
 LINE = (
-    "Humans will still ship better everyday apps in 2027, "
-    "because an app people open daily needs someone who can "
-    "feel embarrassment when a button is in the wrong place."
+    "By late 2027 the better everyday app will be shipped "
+    "by an agent, rebuilt nightly around your habits "
+    "instead of a roadmap written for strangers."
 )
 
 
