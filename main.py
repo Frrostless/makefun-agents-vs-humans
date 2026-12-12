@@ -20,6 +20,8 @@ LINE = (
 
 def main() -> None:
     assert 1 <= len(LINE) <= 180, f"sentence length {len(LINE)} over cap"
+    assert LINE.strip() == LINE and "\n" not in LINE, "line must be one line"
+    assert LINE.endswith(".") and LINE.count(".") == 1, "must be one sentence"
     try:
         import os
 
