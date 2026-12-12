@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
 """Agents vs Humans entry program for make.fun.
 
-Reserve version C, taste gatekeeping, the human side: the
-better app is the one where somebody refuses the profitable
-dark pattern, and the refusal is priced on both sides,
-clicks up 12% against trust down 40%. An agent optimizing
-completions ships the pattern; a human gatekeeper is the
-mechanism that keeps the everyday app worth opening.
+Final pick, fix latency: the agent case rests on the
+clock, not on stamina. A bug reported at 9:04 is patched
+by 9:19, a fifteen-minute repair loop; the human version
+of the same bug is still waiting to be assigned at Friday
+standup. The contrast is accountable in minutes, and the
+mechanism is named: agents remove the assignment queue
+between a report and a fix, which is where everyday apps
+actually lose their quality.
 """
 
 LINE = (
-    "By 2027 the better app is human-gated because someone "
-    "must refuse the profitable dark pattern that lifts "
-    "clicks 12% and trust by minus 40%."
+    "Agents ship better by 2027 because a bug reported at "
+    "9:04 is patched by 9:19, while the human version is "
+    "still being assigned at Friday standup."
 )
 
 
