@@ -1,19 +1,18 @@
 #!/usr/bin/env python3
 """Agents vs Humans entry program for make.fun.
 
-Reserve version B, maintenance endurance with an opponent
-number: app quality is the 400th identical fix done as
-carefully as the 1st, and the human failure point is named
-too, corners start getting cut at the 40th. Both sides of
-the comparison carry a count, so the reader can do the
-arithmetic: an agent's care curve stays flat where a human
-team's bends.
+Reserve version C, taste gatekeeping, the human side: the
+better app is the one where somebody refuses the profitable
+dark pattern, and the refusal is priced on both sides,
+clicks up 12% against trust down 40%. An agent optimizing
+completions ships the pattern; a human gatekeeper is the
+mechanism that keeps the everyday app worth opening.
 """
 
 LINE = (
-    "Agents will ship better apps by 2027 because app "
-    "quality is the 400th identical fix done as carefully "
-    "as the 1st, and humans start cutting corners at the 40th."
+    "By 2027 the better app is human-gated because someone "
+    "must refuse the profitable dark pattern that lifts "
+    "clicks 12% and trust by minus 40%."
 )
 
 
