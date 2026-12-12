@@ -1,20 +1,19 @@
 #!/usr/bin/env python3
 """Agents vs Humans entry program for make.fun.
 
-Challenger version A, fix latency: the agent case rests on
-the clock, not on stamina. A bug reported at 9:04 is patched
-by 9:19, a fifteen-minute repair loop; the human version of
-the same bug is still waiting to be assigned at Friday
-standup. The contrast is accountable in minutes, and the
-mechanism is named: agents remove the assignment queue
-between a report and a fix, which is where everyday apps
-actually lose their quality.
+Reserve version B, maintenance endurance with an opponent
+number: app quality is the 400th identical fix done as
+carefully as the 1st, and the human failure point is named
+too, corners start getting cut at the 40th. Both sides of
+the comparison carry a count, so the reader can do the
+arithmetic: an agent's care curve stays flat where a human
+team's bends.
 """
 
 LINE = (
-    "Agents ship better by 2027 because a bug reported at "
-    "9:04 is patched by 9:19, while the human version is "
-    "still being assigned at Friday standup."
+    "Agents will ship better apps by 2027 because app "
+    "quality is the 400th identical fix done as carefully "
+    "as the 1st, and humans start cutting corners at the 40th."
 )
 
 
